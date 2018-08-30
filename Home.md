@@ -1,4 +1,4 @@
-# Welcome to the Matching App development wiki!
+## Welcome to the Matching App development wiki!
 
 The current effort is to get the system to MVP!
 
