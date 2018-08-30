@@ -2,7 +2,7 @@ _Welcome to the Matching App development wiki!_
 
 ## MVP
 
-**Current initiatives **
+### Current initiatives
 - get the Main Website and Admin Tool to MVP!
 - create tests and documentation
 - create deployment infrastructure
