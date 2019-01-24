@@ -17,4 +17,4 @@ Check out the current [Milestones to MVP](https://github.com/designforsf/brigade
 
 Once we ship a working system, we will expand the Admin Tool.
 
-[Admin Tool Requirements](https://docs.google.com/document/d/1CjUgcbuITYpAynXuuWflXYoJODKbbV17W1Yv-4Ok1sg/edit#heading=h.5im3jolk9y7g) - defined by the UXR dev team
+[Advanced Admin Tool Requirements](https://docs.google.com/document/d/1CjUgcbuITYpAynXuuWflXYoJODKbbV17W1Yv-4Ok1sg/edit#heading=h.5im3jolk9y7g) - defined by the UXR dev team
