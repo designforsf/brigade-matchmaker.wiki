@@ -2,10 +2,12 @@ _Welcome to the Matching App development wiki!_
 
 ## MVP
 
-### Current initiatives
-- get the Main Website and Admin Tool to MVP!
-- create tests and documentation
-- create deployment infrastructure
+### Main near-term goals
+- Main Website and Admin Tool to MVP!
+- tests and documentation
+- deployment infrastructure
+
+Check out the current [Milestones to MVP](https://github.com/designforsf/brigade-matchmaker/milestones?direction=asc&sort=title&state=open).
 
 [Dev stories to get to MVP](https://docs.google.com/spreadsheets/d/1Zlo_-kz_1ZrstNAE-9tV9uLDLXgZNcQszsNnIiFAHRI/edit#gid=0) - Google Spreadsheet
 
